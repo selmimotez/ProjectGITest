@@ -8,3 +8,4 @@ public record AuthResponse(
     String  role,
     boolean mustChangePassword
 ) {}
+bla bla bla
